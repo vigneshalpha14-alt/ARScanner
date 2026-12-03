@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AR Barcode Scanner</string>
+    <string name="detected_zero">Detected: 0</string>
+    <string name="torch_off">Torch: OFF</string>
+    <string name="hint_point_camera">Point the camera at any barcode</string>
+</resources>
